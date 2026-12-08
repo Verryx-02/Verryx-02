@@ -46,7 +46,18 @@ Special thanks to [@maze-srs](https://github.com/maze-srs) for noticing the issu
 
 ---
 
-## University Projects
+## Currently Working On (**In private repository for now**)
+
+| Project | Description | Collaborators |
+|---------|------------|---------------|
+| 🛰️&#8288;🌈&nbsp;**MaCHI** | **Material classification from hyperspectral imagery:**<br>a spectral-spatial residual network (SSRN) on the Pavia University dataset, with ablation studies on spatial context and skip connections (M.Sc. course project, University of Klagenfurt) | [@Riccardo-Gottardi](https://github.com/Riccardo-Gottardi), [@yatharthupmanue](https://github.com/yatharthupmanue) |
+| 🍽️&#8288;📱&nbsp;**Order&nbsp;Up** | **Restaurant ordering and kitchen management:**<br>web app and Android app with a live kitchen board, stock reservations, simulated payments and an LLM-powered menu assistant (Advanced Software Engineering course) | [@Riccardo-Gottardi](https://github.com/Riccardo-Gottardi), [@polyxeni-sgouroglou](https://github.com/polyxeni-sgouroglou) |
+| 🏠&#8288;🖥️&nbsp;**Homelab** | **Self-hosted infrastructure on Proxmox** with remote access through Tailscale; currently adding monitoring. Write-ups on [my blog](https://verryx-02.github.io) | — |
+
+
+---
+
+## Previous University Projects
 
 | Project | Description | Collaborators |
 |---------|------------|---------------|
@@ -102,5 +113,5 @@ I’m leaving my favorite games below. Who knows? Maybe one of these games will 
 
 ---
 
-> “There’s no patch for human stupidity.”  
-> — Kevin Mitnick
+> “The question of whether computers can think is like the question of whether submarines can swim.”  
+> — Edsger Dijkstra
